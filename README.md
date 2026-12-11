@@ -135,21 +135,6 @@ Open **`http://localhost:3000`** in your browser.
 
 ---
 
-## 🎮 Controls
-
-| Action | Control | Description |
-| :--- | :--- | :--- |
-| **Follow Mouse** | Move pointer | The spider tracks the cursor with smooth damping and body sway. |
-| **Wander Mode** | Leave idle | The spider autonomously explores the article and taps resting words. |
-| **Shoot Silk** | Click on any word | Launches a targeted silk thread and triggers a localized glitch. |
-| **Auto-Scroll** | Guide to top/bottom | Automatically scrolls the page when the spider reaches the margins. |
-| **Clear** | HUD Button | Clears all active silk threads and resets glitched words. |
-| **Toggle Silk** | HUD Button | Enables / disables silk extrusion and safety draglines. |
-| **Cycle Size** | HUD Button | Cycles spider scale between **S** ($0.75\times$), **M** ($1.0\times$), and **L** ($1.4\times$). |
-| **Minimize** | HUD `– / +` | Expands or collapses the HUD telemetry panel. |
-
----
-
 ## 📄 License
 
 Distributed under the **MIT License**. Feel free to use, modify, and distribute for personal, educational, or commercial projects.
