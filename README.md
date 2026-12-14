@@ -83,30 +83,6 @@ Araña_Proyect/
 
 ---
 
-## 🔬 How It Works
-
-<p align="center">
-  <img src="images/kinematics-diagram.svg" alt="Inverse Kinematics Diagram" width="85%">
-</p>
-
-<details>
-<summary><b>📐 1. Inverse Kinematics (IK) & Gait</b> (Click to expand)</summary>
-<br>
-
-- **Leg Resolution**: The distance $D$ from hip $(hx, hy, h0)$ to ankle $(uA, zA)$ is triangulated using the **Law of Cosines** to calculate the knee position $(Kx, Ky, zK)$.
-- **Zenithal Projection**: Height is projected horizontally with lateral bowing ($LAT = 0.45$), casting directional ground shadows $(LIGHT\_X, LIGHT\_Y)$.
-- **Gait Timing**: Steps transition with $easeInOut$ curves, alternating support polygons to maintain continuous equilibrium.
-</details>
-
-<details>
-<summary><b>🕸️ 2. Verlet Silk & Glitch Engine</b> (Click to expand)</summary>
-<br>
-
-- **Verlet Integration**: Each silk line consists of discrete points relaxed 6 times per frame: $p \leftarrow p + v \cdot 0.982 + g$.
-- **Glitch Scramble**: Words step through 6 decoding frames at 38ms intervals, triggering temporary CSS 3D skew animations and persistent neon badges.
-</details>
-
----
 
 ## 🚀 Quick Start
 
