@@ -111,6 +111,3 @@ Open **`http://localhost:3000`** in your browser.
 
 ---
 
-## 📄 License
-
-Distributed under the **MIT License**. Feel free to use, modify, and distribute for personal, educational, or commercial projects.
