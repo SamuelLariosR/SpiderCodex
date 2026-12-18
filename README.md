@@ -107,7 +107,7 @@ Open **`http://localhost:3000`** in your browser.
 
 > [!NOTE]
 > **Direct Double-Click (`file://`) Support**:  
-> `index.html` includes an automated dual-loader. If opened directly via `file://` (where Chromium blocks ES modules due to local CORS policies), it seamlessly switches to the standalone engine without requiring server setup
+> `index.html` includes an automated dual-loader. If opened directly via `file://` (where Chromium blocks ES modules due to local CORS policies), it seamlessly switches to the standalone engine without requiring server setup.
 
 ---
 
