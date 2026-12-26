@@ -17,7 +17,7 @@
 
 **Arachnopedia (`Araneae.proc`)** is an interactive web experiment combining an encyclopedic article about spiders with a **real-time procedural biological simulation**.
 
-A biomechanical spider navigates the page, indexing live DOM words via a **Spatial Hashing Grid**, anchoring its 8 limbs with **3D Inverse Kinematics (IK)**, leaving cyberpunk glitch traces, and weaving elastic silk threads driven by **Verlet physics**
+A biomechanical spider navigates the page, indexing live DOM words via a **Spatial Hashing Grid**, anchoring its 8 limbs with **3D Inverse Kinematics (IK)**, leaving cyberpunk glitch traces, and weaving elastic silk threads driven by **Verlet physics**.
 
 ---
 
